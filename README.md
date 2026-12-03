@@ -8,7 +8,7 @@ I share some of the things I’ve made here, along with notes on what tripped me
 
 ---
 
-## 中文介绍
+## 我是八戒
 
 做IT，也做广告。喜欢画画，喜欢看书，更喜欢看电影。
 
